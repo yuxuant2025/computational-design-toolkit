@@ -1,7 +1,7 @@
 .DS_Store
 
 # Staging area for scripts not yet organized / published
-Geometry/others/
+Utilities/Geometry/others/
 
 # Kept locally for reference, not authored by the repo owner
 _excluded/

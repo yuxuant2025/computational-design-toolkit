@@ -10,8 +10,8 @@ Node graph (all stock Houdini heightfield SOPs): `heightfield_noise` →
 `heightfield_erode` → `heightfield_terrace` → `heightfield_flowfield` →
 `heightfield_visualize`, with mask nodes controlling where erosion is applied.
 
-Pairs well with [`Analysis/slope`](../slope) and
-[`Analysis/rainwater_flow`](../rainwater_flow) — three different ways of
+Pairs well with [`slope`](../../Terrain/slope) and
+[`rainwater_flow`](../rainwater_flow) — three different ways of
 evaluating how water and material move across a site.
 
 ## File

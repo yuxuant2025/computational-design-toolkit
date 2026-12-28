@@ -5,7 +5,7 @@ repetitive drawing and layout tasks.
 
 These are written in **ExtendScript** (Adobe's ECMAScript 3 dialect of
 JavaScript), saved as `.jsx` files. They are unrelated to the Grasshopper work
-in [`Geometry/`](../Geometry) and [`Modeling_Help/`](../Modeling_Help) — a
+in [`Geometry/`](../Geometry) and [`Modeling/`](../Modeling) — a
 different tool and language, grouped here for convenience.
 
 ## Running a script

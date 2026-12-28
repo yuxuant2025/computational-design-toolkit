@@ -1,4 +1,4 @@
-# Modeling Help
+# Modeling
 
 Small, single-purpose Grasshopper definitions for everyday modeling tasks —
 the kind of thing you drop into your own file when you need it, not a finished
