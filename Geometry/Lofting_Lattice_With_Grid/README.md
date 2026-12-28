@@ -65,7 +65,7 @@ solid, and extrudes each surviving segment into a rectangular beam.
 
 ## Usage
 
-1. Open `lofting_lattice_with_grid.gh` in Grasshopper (Rhino 7+).
+1. Open `lofting_lattice_with_grid.gh` in Grasshopper (Rhino 8).
 2. Reference the driving surface / boundary geometry from Rhino into the
    definition's inputs.
 3. Adjust `spacing`, `gap`, `depth`, `grid_space`, `bw`, and `bh` sliders to
@@ -82,5 +82,6 @@ Project renders using output from this definition:
 
 ## Software
 
-- Rhino + Grasshopper (Rhino 7 or later)
-- RhinoCommon / `Rhino.Geometry` (via GhPython)
+- Rhino 8 + Grasshopper. The definition uses Rhino 8's **Python 3 Script**
+  components, which are not available in Rhino 7.
+- RhinoCommon / `Rhino.Geometry`

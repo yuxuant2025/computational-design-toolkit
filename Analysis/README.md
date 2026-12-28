@@ -28,6 +28,9 @@ decision.
 
 ## Software
 
-- Rhino + Grasshopper (Rhino 7 or later) — all topics except `erosion`
-- `rockfall` additionally requires the Kangaroo physics plugin
-- `erosion` requires SideFX Houdini instead of Rhino/Grasshopper
+- Rhino + Grasshopper: all topics except `erosion` (definitions were saved
+  with Rhino 8 / Grasshopper 8.29)
+- `rainwater_flow` additionally requires the **SonicFlow** plugin
+- `rockfall` uses **Kangaroo 2**, which ships with Rhino 7 and later
+- `erosion` requires SideFX Houdini (saved with Houdini 21.0) instead of
+  Rhino/Grasshopper

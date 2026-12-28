@@ -18,7 +18,7 @@ The packing routine and its parameters live inside the definition — open the
 
 ## Usage
 
-1. Open `circle_packing.gh` in Grasshopper (Rhino 7+).
+1. Open `circle_packing.gh` in Grasshopper with **Kangaroo 1** installed.
 2. Reference the boundary geometry into the definition.
 3. Adjust the packing parameters (count, radius range, iterations) and let the
    solver relax the circles into place.
@@ -29,5 +29,8 @@ Enscape renders from April 2020 using the packed output as a floor pattern.
 
 ## Software
 
-- Rhino + Grasshopper (Rhino 7 or later)
+- Rhino + Grasshopper (file saved with Grasshopper 0.9)
+- Kangaroo 0.082 (Kangaroo 1, legacy physics plugin by Daniel Piker). It is
+  separate from the Kangaroo 2 bundled with Rhino 7/8 and must be installed
+  on its own. Not yet tested in Rhino 8.
 - Enscape (rendering)

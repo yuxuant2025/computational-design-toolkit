@@ -18,4 +18,6 @@ as lines / curves ready to give a section.
 
 ## Software
 
-- Rhino + Grasshopper
+- Rhino + Grasshopper (file saved with Grasshopper 0.9; not yet re-tested in
+  Rhino 8)
+- BullAnt (Geometry Gym) and LunchBox plugins

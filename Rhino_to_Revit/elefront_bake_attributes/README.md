@@ -12,11 +12,12 @@ downstream BIM tools instead of being lost on bake.
 
 ## Usage
 
-1. Open in Grasshopper (Rhino 7+) with the **Elefront** plugin installed.
+1. Open in Grasshopper (Rhino 8) with the **eleFront** plugin installed.
 2. Reference the geometry and the attribute key/value pairs to attach.
 3. Bake — the resulting Rhino objects carry the attributes as user text.
 
 ## Software
 
-- Rhino + Grasshopper
-- Elefront (plugin, required)
+- Rhino 8 + Grasshopper (uses Rhino 8 model-object components such as
+  `Query Model Objects`)
+- eleFront 5.2 (plugin, required)
