@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-labelledby="t d">
   <title id="t">Computational Design Toolkit — methodological framework</title>
-  <desc id="d">Conceptual diagram, not software output. Four stages: Geospatial Intelligence feeds Environmental Analysis, which feeds Rule-Based Generation; Environmental Sensing feeds time-series data back into analysis. Filled markers are tools available in the repository; hollow markers are planned.</desc>
+  <desc id="d">Conceptual diagram, not software output. Four stages: Geospatial Intelligence feeds Environmental Analysis, which informs Natural Geometry Generation; Environmental Sensing feeds time-series data back into analysis. Filled markers are tools available in the repository; hollow markers are planned.</desc>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
       <path d="M0,0 L10,5 L0,10 z" fill="#5B6B70"/>
@@ -64,13 +64,13 @@
     <rect class="box" width="368" height="252" rx="4"/>
     <rect width="368" height="5" fill="#5E8C61"/>
     <text x="24" y="38" class="mono slate num">03</text>
-    <text x="24" y="64" class="sans ink head">Rule-Based Generation</text>
-    <text x="24" y="88" class="sans slate q">How do constraints become spatial decisions?</text>
+    <text x="24" y="64" class="sans ink head">Natural Geometry Generation</text>
+    <text x="24" y="88" class="sans slate q">How can natural form be generated from rules?</text>
     <g class="sans ink tool">
-      <circle cx="30" cy="125" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="130">Suitability-driven planting</text>
-      <circle cx="30" cy="151" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="156">Constraint-based path generation</text>
-      <circle cx="30" cy="177" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="182">Terrain-responsive subdivision</text>
-      <circle cx="30" cy="203" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="208">Multi-criteria comparison</text>
+      <circle cx="30" cy="125" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="130">Procedural terrain &amp; landforms</text>
+      <circle cx="30" cy="151" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="156">Rock &amp; boulder generation</text>
+      <circle cx="30" cy="177" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="182">Vegetation scattering</text>
+      <circle cx="30" cy="203" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="208">Streams, ponds &amp; shorelines</text>
     </g>
   </g>
 

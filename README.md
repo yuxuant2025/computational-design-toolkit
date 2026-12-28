@@ -2,13 +2,14 @@
 
 **Computational Methods for Environmental Intelligence & Spatial Design**
 
-![Framework diagram: Geospatial Intelligence feeds Environmental Analysis, which feeds Rule-Based Generation, with Environmental Sensing feeding time-series data back into analysis](.github/assets/hero_framework.svg)
+![Framework diagram: Geospatial Intelligence feeds Environmental Analysis, which informs Natural Geometry Generation, with Environmental Sensing feeding time-series data back into analysis](.github/assets/hero_framework.svg)
 
 <sub>*Conceptual diagram, not software output. Filled markers are tools in this
 repository today; hollow markers are in development.*</sub>
 
-A toolkit for reading a site's spatial and environmental conditions and turning
-them into explicit, reproducible design decisions. It is built on Rhino +
+A toolkit for reading a landscape's spatial and environmental conditions and
+generating natural geometry (terrain, rock, vegetation, and water) from
+explicit, reproducible rules. It is built on Rhino +
 Grasshopper, Python, and Houdini, and developed by **Yuxuan Tu**.
 
 The toolkit grew out of scripts written for architecture and landscape
@@ -19,7 +20,7 @@ about a site:
 |---|--------|----------|
 | **01** | **Geospatial Intelligence** | What is the spatial context? |
 | **02** | **Environmental Analysis** | What are the environmental conditions? |
-| **03** | **Rule-Based Generation** | How do constraints become spatial decisions? |
+| **03** | **Natural Geometry Generation** | How can natural form be generated from rules? |
 | **04** | **Environmental Sensing** | How do conditions change over time? |
 
 Supporting utilities (parametric geometry, modeling aids, Rhino ↔ Revit
@@ -40,7 +41,7 @@ computational-design-toolkit/
     └── Illustrator/        stroke-to-fill
 ```
 
-New sections (`Geospatial/`, `Rule_Based_Generation/`, `Environmental_Sensing/`)
+New sections (`Geospatial/`, `Natural_Geometry/`, `Environmental_Sensing/`)
 will be added as their first tools are published.
 
 ## Environmental Analysis
@@ -79,6 +80,8 @@ engineering analysis.
 - **Environmental Analysis:** aspect and terrain classification, flow
   accumulation, watershed delineation, written as tested Python modules
   with Grasshopper components on top.
+- **Natural Geometry Generation:** procedural terrain and landforms, rocks
+  and boulders, vegetation scattering, and streams, ponds, and shorelines.
 
 ## Requirements
 
