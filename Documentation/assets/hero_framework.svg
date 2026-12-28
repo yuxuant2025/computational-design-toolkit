@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="580" viewBox="0 0 1280 580" role="img" aria-labelledby="t d">
+  <title id="t">Computational Design Toolkit — methodological framework</title>
+  <desc id="d">Conceptual diagram, not software output. Four stages: Geospatial Intelligence feeds Environmental Analysis, which feeds Rule-Based Generation; Environmental Sensing feeds time-series data back into analysis. Filled markers are tools available in the repository; hollow markers are planned.</desc>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0,0 L10,5 L0,10 z" fill="#5B6B70"/>
+    </marker>
+    <style>
+      .sans { font-family: "Helvetica Neue", Helvetica, Arial, sans-serif; }
+      .mono { font-family: SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace; }
+      .ink { fill: #1F2A2E; }
+      .slate { fill: #5B6B70; }
+      .box { fill: #FFFFFF; stroke: #D5D2C6; stroke-width: 1; }
+      .tool { font-size: 15px; }
+      .num { font-size: 13px; letter-spacing: 1px; }
+      .head { font-size: 20px; font-weight: 600; }
+      .q { font-size: 14px; font-style: italic; }
+      .link { stroke: #5B6B70; stroke-width: 1.5; fill: none; }
+    </style>
+  </defs>
+
+  <!-- paper -->
+  <rect width="1280" height="580" fill="#F6F5F0"/>
+
+  <!-- header -->
+  <text x="48" y="52" class="sans mono slate num">COMPUTATIONAL DESIGN TOOLKIT</text>
+  <text x="48" y="84" class="sans ink" font-size="24" font-weight="600">Computational Methods for Environmental Intelligence &amp; Spatial Design</text>
+  <text x="1232" y="52" class="sans slate" font-size="13" font-style="italic" text-anchor="end">Conceptual diagram · not software output</text>
+
+  <!-- ============ 01 GEOSPATIAL ============ -->
+  <g transform="translate(48,120)">
+    <rect class="box" width="368" height="252" rx="4"/>
+    <rect width="368" height="5" fill="#8A7A52"/>
+    <text x="24" y="38" class="mono slate num">01</text>
+    <text x="24" y="64" class="sans ink head">Geospatial Intelligence</text>
+    <text x="24" y="88" class="sans slate q">What is the spatial context?</text>
+    <g class="sans ink tool">
+      <circle cx="30" cy="125" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="130">GeoJSON converter</text>
+      <circle cx="30" cy="151" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="156">DEM → terrain mesh</text>
+      <circle cx="30" cy="177" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="182">Coordinate transformation</text>
+      <circle cx="30" cy="203" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="208">OpenStreetMap importer</text>
+      <circle cx="30" cy="229" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="234">Land-cover importer</text>
+    </g>
+  </g>
+
+  <!-- ============ 02 ANALYSIS ============ -->
+  <g transform="translate(456,120)">
+    <rect class="box" width="368" height="252" rx="4"/>
+    <rect width="368" height="5" fill="#3D7F96"/>
+    <text x="24" y="38" class="mono slate num">02</text>
+    <text x="24" y="64" class="sans ink head">Environmental Analysis</text>
+    <text x="24" y="88" class="sans slate q">What are the environmental conditions?</text>
+    <g class="sans ink tool">
+      <circle cx="30" cy="125" r="5" fill="#3D7F96"/><text x="46" y="130">Slope analysis</text>
+      <circle cx="30" cy="151" r="5" fill="#3D7F96"/><text x="46" y="156">Rainwater flow paths</text>
+      <circle cx="30" cy="177" r="5" fill="#3D7F96"/><text x="46" y="182">Rockfall simulation</text>
+      <circle cx="30" cy="203" r="5" fill="#3D7F96"/><text x="46" y="208">Erosion simulation <tspan class="slate">(Houdini)</tspan></text>
+      <circle cx="30" cy="229" r="5" fill="none" stroke="#3D7F96" stroke-width="1.5"/><text x="46" y="234">Flow accumulation · watersheds</text>
+    </g>
+  </g>
+
+  <!-- ============ 03 GENERATION ============ -->
+  <g transform="translate(864,120)">
+    <rect class="box" width="368" height="252" rx="4"/>
+    <rect width="368" height="5" fill="#5E8C61"/>
+    <text x="24" y="38" class="mono slate num">03</text>
+    <text x="24" y="64" class="sans ink head">Rule-Based Generation</text>
+    <text x="24" y="88" class="sans slate q">How do constraints become spatial decisions?</text>
+    <g class="sans ink tool">
+      <circle cx="30" cy="125" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="130">Suitability-driven planting</text>
+      <circle cx="30" cy="151" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="156">Constraint-based path generation</text>
+      <circle cx="30" cy="177" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="182">Terrain-responsive subdivision</text>
+      <circle cx="30" cy="203" r="5" fill="none" stroke="#5E8C61" stroke-width="1.5"/><text x="46" y="208">Multi-criteria comparison</text>
+    </g>
+  </g>
+
+  <!-- forward links -->
+  <path class="link" d="M416,246 L452,246" marker-end="url(#arrow)"/>
+  <path class="link" d="M824,246 L860,246" marker-end="url(#arrow)"/>
+
+  <!-- ============ 04 SENSING ============ -->
+  <g transform="translate(48,432)">
+    <rect class="box" width="1184" height="76" rx="4"/>
+    <rect width="5" height="76" fill="#B8863B"/>
+    <text x="24" y="32" class="mono slate num">04</text>
+    <text x="58" y="32" class="sans ink" font-size="18" font-weight="600">Environmental Sensing</text>
+    <text x="24" y="58" class="sans slate q">How do conditions change over time?</text>
+    <g class="sans ink tool">
+      <circle cx="420" cy="43" r="5" fill="none" stroke="#B8863B" stroke-width="1.5"/><text x="434" y="48">Sensor CSV import</text>
+      <circle cx="596" cy="43" r="5" fill="none" stroke="#B8863B" stroke-width="1.5"/><text x="610" y="48">Time-series visualization</text>
+      <circle cx="808" cy="43" r="5" fill="none" stroke="#B8863B" stroke-width="1.5"/><text x="822" y="48">Spatial interpolation</text>
+      <circle cx="990" cy="43" r="5" fill="none" stroke="#B8863B" stroke-width="1.5"/><text x="1004" y="48">Threshold maps</text>
+    </g>
+  </g>
+
+  <!-- feedback: sensing → analysis -->
+  <path class="link" d="M640,430 L640,376" marker-end="url(#arrow)"/>
+  <text x="652" y="408" class="sans slate" font-size="13">time-series feedback</text>
+
+  <!-- footer: legend + utilities -->
+  <g class="sans slate" font-size="13">
+    <circle cx="54" cy="545" r="5" fill="#5B6B70"/><text x="66" y="550">available in repository</text>
+    <circle cx="232" cy="545" r="5" fill="none" stroke="#5B6B70" stroke-width="1.5"/><text x="244" y="550">planned — see ROADMAP.md</text>
+    <text x="1232" y="550" text-anchor="end">Supporting utilities: parametric geometry · modeling aids · Rhino ↔ Revit interop · Illustrator automation</text>
+  </g>
+</svg>
