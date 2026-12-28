@@ -13,6 +13,6 @@ than generating or evaluating geometry on their own.
 
 ## Software
 
-- Rhino + Grasshopper
-- Revit
-- Elefront (plugin, required for `elefront_bake_attributes`)
+- Rhino 8 + Grasshopper
+- Revit + Rhino.Inside.Revit (required for `block_to_family`)
+- eleFront 5 (plugin, required for `elefront_bake_attributes`)

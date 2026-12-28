@@ -11,11 +11,12 @@ Rhino/Grasshopper model into a Revit/BIM workflow.
 
 ## Usage
 
-1. Open in Grasshopper (Rhino 7+).
+1. Open in Grasshopper inside Revit through **Rhino.Inside.Revit** (Rhino 8).
 2. Reference the Rhino blocks to convert.
 3. Set the target Revit family / category mapping.
 
 ## Software
 
-- Rhino + Grasshopper
+- Rhino 8 + Grasshopper
+- Rhino.Inside.Revit (required; the file was saved with version 1.35)
 - Revit (destination for the converted families)

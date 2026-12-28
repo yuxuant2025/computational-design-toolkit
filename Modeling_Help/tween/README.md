@@ -18,4 +18,6 @@ building transition geometry, or lofting through generated intermediates.
 
 ## Software
 
-- Rhino + Grasshopper
+- Rhino + Grasshopper (file saved with Grasshopper 0.9; not yet re-tested in
+  Rhino 8)
+- CORE.GH (Thornton Tomasetti CORE studio) and LunchBox plugins

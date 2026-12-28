@@ -24,4 +24,10 @@ now.
 
 ## Software
 
-- Rhino + Grasshopper (Rhino 7 or later)
+- Rhino + Grasshopper. Most definitions here were saved with older
+  Grasshopper versions (0.9 or Rhino 7) and have not been re-tested in Rhino 8.
+- Plugins:
+  - `tween`: CORE.GH, LunchBox
+  - `diagrid`: BullAnt, LunchBox
+  - `fillet`: BullAnt
+  - `contour`, `ramp`, `perforation`: native components only
