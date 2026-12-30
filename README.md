@@ -31,6 +31,7 @@ and production work around these methods.
 
 ```text
 computational-design-toolkit/
+├── Geospatial/             site_anchor, gis_import, gis_export, attribute_map
 ├── Environmental_Analysis/
 │   ├── Terrain/            slope, rockfall
 │   └── Hydrology/          rainwater_flow, erosion
@@ -41,8 +42,27 @@ computational-design-toolkit/
     └── Illustrator/        stroke-to-fill
 ```
 
-New sections (`Geospatial/`, `Natural_Geometry/`, `Environmental_Sensing/`)
-will be added as their first tools are published.
+New sections (`Natural_Geometry/`, `Environmental_Sensing/`) will be added
+as their first tools are published.
+
+## Geospatial Intelligence
+
+Tools that move real-world spatial data into the design model and back out.
+A **site anchor** saved in the Rhino file records how model space relates to
+State Plane, so CAD drawings in State Plane, GIS layers in any supported
+coordinate system, and the Rhino model all line up without manual moves.
+
+| Tool | What it does | Host · dependencies |
+|------|--------------|---------------------|
+| [site_anchor](Geospatial/site_anchor) | Links model space to a State Plane zone (base point, north rotation, units) and moves geometry between them; can calibrate from matching points. | Rhino 8 + Grasshopper · none |
+| [gis_import](Geospatial/gis_import) | GeoJSON, ArcGIS JSON and Shapefiles into model space, with every attribute kept on its object. | Rhino 8 + Grasshopper · none |
+| [gis_export](Geospatial/gis_export) | Model geometry and attributes to GeoJSON in real-world coordinates, for ArcGIS, QGIS and web maps. | Rhino 8 + Grasshopper · none |
+| [attribute_map](Geospatial/attribute_map) | Colours, extrudes and labels objects by any attribute (categories, natural breaks, quantile, equal interval), with a legend. | Rhino 8 + Grasshopper · none |
+
+The coordinate maths is a pure-Python library (`Geospatial/geobridge`)
+covering all 903 NAD83 State Plane zones and UTM, tested against PROJ to
+better than a millimetre. See the [Geospatial README](Geospatial) for the
+details, limitations and synthetic example data.
 
 ## Environmental Analysis
 
@@ -75,8 +95,7 @@ engineering analysis.
 
 ## In development
 
-- **Geospatial Intelligence:** GeoJSON import/export, DEM-to-terrain mesh,
-  coordinate-system transformation.
+- **Geospatial Intelligence:** DEM-to-terrain mesh, OpenStreetMap import.
 - **Environmental Analysis:** aspect and terrain classification, flow
   accumulation, watershed delineation, written as tested Python modules
   with Grasshopper components on top.
@@ -87,7 +106,7 @@ engineering analysis.
 
 | Host | Used by |
 |------|---------|
-| Rhino 8 + Grasshopper | All Grasshopper tools. Lofting Lattice With Grid, block_to_family, and elefront_bake_attributes require Rhino 8. |
+| Rhino 8 + Grasshopper | All Grasshopper tools. The Geospatial tools, Lofting Lattice With Grid, block_to_family, and elefront_bake_attributes require Rhino 8 (Python 3). |
 | Grasshopper plugins | Listed per tool above and in each tool's README. Install from [Food4Rhino](https://www.food4rhino.com/) or the Rhino Package Manager. |
 | SideFX Houdini 21 | erosion |
 | Autodesk Revit + Rhino.Inside.Revit | block_to_family |

@@ -35,11 +35,11 @@
     <text x="24" y="64" class="sans ink head">Geospatial Intelligence</text>
     <text x="24" y="88" class="sans slate q">What is the spatial context?</text>
     <g class="sans ink tool">
-      <circle cx="30" cy="125" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="130">GeoJSON converter</text>
-      <circle cx="30" cy="151" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="156">DEM → terrain mesh</text>
-      <circle cx="30" cy="177" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="182">Coordinate transformation</text>
-      <circle cx="30" cy="203" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="208">OpenStreetMap importer</text>
-      <circle cx="30" cy="229" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="234">Land-cover importer</text>
+      <circle cx="30" cy="125" r="5" fill="#8A7A52"/><text x="46" y="130">State Plane ↔ model space</text>
+      <circle cx="30" cy="151" r="5" fill="#8A7A52"/><text x="46" y="156">GeoJSON · Shapefile import / export</text>
+      <circle cx="30" cy="177" r="5" fill="#8A7A52"/><text x="46" y="182">Attribute mapping &amp; legends</text>
+      <circle cx="30" cy="203" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="208">DEM → terrain mesh</text>
+      <circle cx="30" cy="229" r="5" fill="none" stroke="#8A7A52" stroke-width="1.5"/><text x="46" y="234">OpenStreetMap importer</text>
     </g>
   </g>
 
