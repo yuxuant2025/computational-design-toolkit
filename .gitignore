@@ -5,3 +5,7 @@ Utilities/Geometry/others/
 
 # Kept locally for reference, not authored by the repo owner
 _excluded/
+
+# Python caches
+__pycache__/
+.pytest_cache/
