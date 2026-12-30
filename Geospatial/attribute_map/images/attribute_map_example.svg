@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="760" viewBox="0 0 1200 760">
+<style>.h{font:600 18px 'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#1F2A2E}.l{font:13px 'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#1F2A2E}.s{font:italic 13px 'Helvetica Neue',Helvetica,Arial,sans-serif;fill:#5B6B70}</style>
+<rect width="1200" height="760" fill="#F6F5F0"/>
+<text x="48" y="30" class="s">Software output: geobridge on SYNTHETIC example data, in model space (feet) around the site anchor (red cross). Drawn by tools/render_example_figure.py.</text>
+<g>
+<text x="48" y="62" class="h">Soils by hydrologic group (ArcGIS JSON, State Plane)</text>
+<clipPath id="c48"><rect x="48" y="80" width="540" height="540"/></clipPath>
+<rect x="48" y="80" width="540" height="540" fill="#FFFFFF" stroke="#D5D2C6"/>
+<g clip-path="url(#c48)">
+<path d="M138.4,565.1 L97.5,373.0 L243.4,291.8 L318.4,526.8 L138.4,565.1 Z" fill="rgb(61,127,150)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M318.4,526.8 L243.4,291.8 L379.8,225.2 L474.5,493.6 L318.4,526.8 Z" fill="rgb(138,122,82)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M474.5,493.6 L379.8,225.2 L504.2,161.1 L570.5,473.2 L474.5,493.6 Z" fill="rgb(94,140,97)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M97.5,373.0 L66.9,228.9 L499.1,137.1 L504.2,161.1 L379.8,225.2 L243.4,291.8 L97.5,373.0 Z" fill="rgb(184,134,59)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M116.8,463.6 L131.5,462.0 L146.2,460.5 L160.9,458.8 L175.5,456.6 L189.9,453.4 L204.1,449.2 L217.9,443.6 L231.5,436.6 L244.7,428.0 L257.6,417.9 L270.3,406.5 L282.6,393.8 L294.8,380.1 L306.8,365.8 L318.7,351.1 L330.7,336.4 L342.7,322.0 L354.8,308.4 L367.2,295.7 L379.8,284.2 L392.7,274.1 L405.9,265.6 L419.5,258.5 L433.4,252.9 L447.5,248.7 L461.9,245.6 L476.5,243.3 L491.2,241.7 L505.9,240.2 L520.7,238.6" fill="none" stroke="#1D5470" stroke-width="2.5"/>
+<circle cx="176.2" cy="506.8" r="6" fill="rgb(230,241,244)" stroke="#1F2A2E"/>
+<circle cx="251.8" cy="390.4" r="6" fill="rgb(148,195,210)" stroke="#1F2A2E"/>
+<circle cx="316.2" cy="339.1" r="6" fill="rgb(76,141,164)" stroke="#1F2A2E"/>
+<circle cx="363.4" cy="266.3" r="6" fill="rgb(29,84,112)" stroke="#1F2A2E"/>
+<circle cx="437.3" cy="200.4" r="6" fill="rgb(29,84,112)" stroke="#1F2A2E"/>
+<circle cx="178.3" cy="280.6" r="6" fill="rgb(148,195,210)" stroke="#1F2A2E"/>
+<circle cx="435.2" cy="426.7" r="6" fill="rgb(230,241,244)" stroke="#1F2A2E"/>
+<circle cx="503.9" cy="336.8" r="6" fill="rgb(148,195,210)" stroke="#1F2A2E"/>
+<path d="M318.0,350.0 m-8,0 h16 m-8,-8 v16" stroke="#C2553A" stroke-width="2"/>
+</g>
+<rect x="48" y="637" width="14" height="14" fill="rgb(61,127,150)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="68" y="648" class="l">A (1)</text>
+<rect x="48" y="659" width="14" height="14" fill="rgb(138,122,82)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="68" y="670" class="l">B (1)</text>
+<rect x="48" y="681" width="14" height="14" fill="rgb(94,140,97)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="68" y="692" class="l">C (1)</text>
+<rect x="48" y="703" width="14" height="14" fill="rgb(184,134,59)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="68" y="714" class="l">D (1)</text>
+</g>
+<g>
+<text x="652" y="62" class="h">Flood hazard zones (GeoJSON, lon/lat)</text>
+<clipPath id="c652"><rect x="652" y="80" width="540" height="540"/></clipPath>
+<rect x="652" y="80" width="540" height="540" fill="#FFFFFF" stroke="#D5D2C6"/>
+<g clip-path="url(#c652)">
+<path d="M699.4,362.7 L742.2,564.4 L756.9,562.8 L771.7,561.3 L786.4,559.6 L801.0,557.4 L815.3,554.3 L829.5,550.0 L843.4,544.5 L856.9,537.4 L870.2,528.8 L883.1,518.8 L895.7,507.3 L908.1,494.6 L920.2,480.9 L932.2,466.6 L944.2,451.9 L956.1,437.2 L968.1,422.9 L980.2,409.2 L992.6,396.5 L1005.2,385.0 L1018.1,375.0 L1031.4,366.4 L1044.9,359.4 L1058.8,353.8 L1073.0,349.5 L1087.3,346.4 L1101.9,344.2 L1116.6,342.5 L1131.4,341.0 L1146.1,339.4 L1103.2,137.7 L1088.5,139.3 L1073.8,140.8 L1059.1,142.5 L1044.5,144.7 L1030.1,147.9 L1015.9,152.1 L1002.1,157.7 L988.5,164.7 L975.3,173.3 L962.4,183.4 L949.7,194.8 L937.4,207.5 L925.2,221.2 L913.2,235.5 L901.3,250.2 L889.4,264.9 L877.3,279.3 L865.2,292.9 L852.8,305.6 L840.2,317.1 L827.3,327.2 L814.1,335.7 L800.5,342.8 L786.6,348.4 L772.5,352.6 L758.1,355.7 L743.5,358.0 L728.8,359.6 L714.1,361.1 L699.4,362.7 Z" fill="rgb(230,241,244)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M708.5,405.9 L733.0,521.2 L747.7,519.6 L762.5,518.1 L777.2,516.4 L791.8,514.2 L806.2,511.1 L820.3,506.8 L834.2,501.2 L847.7,494.2 L861.0,485.6 L873.9,475.6 L886.5,464.1 L898.9,451.4 L911.0,437.7 L923.0,423.4 L935.0,408.7 L946.9,394.0 L958.9,379.7 L971.1,366.0 L983.4,353.3 L996.0,341.8 L1009.0,331.8 L1022.2,323.2 L1035.7,316.1 L1049.6,310.6 L1063.8,306.3 L1078.2,303.2 L1092.7,301.0 L1107.4,299.3 L1122.2,297.8 L1136.9,296.2 L1112.4,181.0 L1097.7,182.6 L1082.9,184.0 L1068.2,185.7 L1053.7,188.0 L1039.3,191.1 L1025.1,195.3 L1011.2,200.9 L997.7,207.9 L984.5,216.5 L971.5,226.6 L958.9,238.1 L946.6,250.7 L934.4,264.4 L922.4,278.8 L910.5,293.4 L898.5,308.1 L886.5,322.5 L874.4,336.2 L862.0,348.8 L849.4,360.3 L836.5,370.4 L823.3,379.0 L809.7,386.0 L795.8,391.6 L781.7,395.8 L767.3,398.9 L752.7,401.2 L738.0,402.9 L723.3,404.3 L708.5,405.9 Z M876.4,345.9 L873.2,318.9 L905.5,317.1 L906.3,344.5 L876.4,345.9 Z" fill="rgb(107,169,191)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M716.2,442.0 L725.4,485.2 L740.1,483.6 L754.8,482.1 L769.5,480.4 L784.1,478.2 L798.5,475.1 L812.7,470.8 L826.5,465.2 L840.1,458.2 L853.3,449.6 L866.2,439.5 L878.9,428.1 L891.2,415.4 L903.4,401.7 L915.4,387.4 L927.3,372.7 L939.2,358.0 L951.3,343.6 L963.4,330.0 L975.8,317.3 L988.4,305.8 L1001.3,295.7 L1014.5,287.2 L1028.1,280.1 L1042.0,274.5 L1056.1,270.3 L1070.5,267.2 L1085.1,265.0 L1099.8,263.3 L1114.5,261.8 L1129.2,260.2 L1120.1,217.0 L1105.3,218.6 L1090.6,220.0 L1075.9,221.7 L1061.3,224.0 L1046.9,227.1 L1032.8,231.3 L1018.9,236.9 L1005.3,244.0 L992.1,252.5 L979.2,262.6 L966.6,274.1 L954.2,286.8 L942.1,300.4 L930.1,314.8 L918.1,329.5 L906.2,344.2 L894.2,358.5 L882.0,372.2 L869.7,384.9 L857.1,396.3 L844.1,406.4 L830.9,415.0 L817.3,422.0 L803.5,427.6 L789.3,431.8 L774.9,434.9 L760.3,437.2 L745.7,438.9 L730.9,440.4 L716.2,442.0 Z" fill="rgb(29,84,112)" fill-rule="evenodd" stroke="#FFFFFF" stroke-width="1"/>
+<path d="M720.8,463.6 L735.5,462.0 L750.2,460.5 L764.9,458.8 L779.5,456.6 L793.9,453.4 L808.1,449.2 L821.9,443.6 L835.5,436.6 L848.7,428.0 L861.6,417.9 L874.3,406.5 L886.6,393.8 L898.8,380.1 L910.8,365.8 L922.7,351.1 L934.7,336.4 L946.7,322.0 L958.8,308.4 L971.2,295.7 L983.8,284.2 L996.7,274.1 L1009.9,265.6 L1023.5,258.5 L1037.4,252.9 L1051.5,248.7 L1065.9,245.6 L1080.5,243.3 L1095.2,241.7 L1109.9,240.2 L1124.7,238.6" fill="none" stroke="#FFFFFF" stroke-width="2" stroke-dasharray="6 4"/>
+<path d="M922.0,350.0 m-8,0 h16 m-8,-8 v16" stroke="#C2553A" stroke-width="2"/>
+</g>
+<rect x="652" y="637" width="14" height="14" fill="rgb(230,241,244)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="672" y="648" class="l">0.2 PCT ANNUAL CHANCE FLOOD HAZARD (1)</text>
+<rect x="652" y="659" width="14" height="14" fill="rgb(29,84,112)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="672" y="670" class="l">FLOODWAY (1)</text>
+<rect x="652" y="681" width="14" height="14" fill="rgb(107,169,191)" stroke="#8A9599" stroke-width="0.5"/>
+<text x="672" y="692" class="l">FLOODWAY FRINGE (1)</text>
+</g>
+<text x="48" y="744" class="s">Stream (Shapefile, UTM 10N) and soil-moisture sensors (Shapefile, UTM 10N; darker = wetter) are overlaid on the soils; the stream is dashed on the flood map.</text>
+</svg>

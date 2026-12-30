@@ -1,0 +1,188 @@
+{
+ "displayFieldName": "MUSYM",
+ "geometryType": "esriGeometryPolygon",
+ "spatialReference": {
+  "wkid": 2269,
+  "latestWkid": 2269
+ },
+ "fields": [
+  {
+   "name": "OBJECTID",
+   "type": "esriFieldTypeOID"
+  },
+  {
+   "name": "MUSYM",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "name": "HYD_GROUP",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "name": "DRAINAGE",
+   "type": "esriFieldTypeString"
+  },
+  {
+   "name": "KSAT_UM_S",
+   "type": "esriFieldTypeDouble"
+  },
+  {
+   "name": "SOURCE",
+   "type": "esriFieldTypeString"
+  }
+ ],
+ "features": [
+  {
+   "attributes": {
+    "OBJECTID": 1,
+    "MUSYM": "SyA",
+    "HYD_GROUP": "A",
+    "DRAINAGE": "Well drained",
+    "KSAT_UM_S": 28.0,
+    "SOURCE": "SYNTHETIC"
+   },
+   "geometry": {
+    "rings": [
+     [
+      [
+       7599801.9566,
+       712895.1262
+      ],
+      [
+       7599801.9566,
+       713695.1262
+      ],
+      [
+       7600451.9566,
+       713895.1262
+      ],
+      [
+       7600551.9566,
+       712895.1262
+      ],
+      [
+       7599801.9566,
+       712895.1262
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 2,
+    "MUSYM": "WoB",
+    "HYD_GROUP": "B",
+    "DRAINAGE": "Moderately well drained",
+    "KSAT_UM_S": 9.0,
+    "SOURCE": "SYNTHETIC"
+   },
+   "geometry": {
+    "rings": [
+     [
+      [
+       7600551.9566,
+       712895.1262
+      ],
+      [
+       7600451.9566,
+       713895.1262
+      ],
+      [
+       7601051.9566,
+       714045.1262
+      ],
+      [
+       7601201.9566,
+       712895.1262
+      ],
+      [
+       7600551.9566,
+       712895.1262
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 3,
+    "MUSYM": "HlC",
+    "HYD_GROUP": "C",
+    "DRAINAGE": "Somewhat poorly drained",
+    "KSAT_UM_S": 3.0,
+    "SOURCE": "SYNTHETIC"
+   },
+   "geometry": {
+    "rings": [
+     [
+      [
+       7601201.9566,
+       712895.1262
+      ],
+      [
+       7601051.9566,
+       714045.1262
+      ],
+      [
+       7601601.9566,
+       714195.1262
+      ],
+      [
+       7601601.9566,
+       712895.1262
+      ],
+      [
+       7601201.9566,
+       712895.1262
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "attributes": {
+    "OBJECTID": 4,
+    "MUSYM": "Mu",
+    "HYD_GROUP": "D",
+    "DRAINAGE": "Poorly drained",
+    "KSAT_UM_S": 0.4,
+    "SOURCE": "SYNTHETIC"
+   },
+   "geometry": {
+    "rings": [
+     [
+      [
+       7599801.9566,
+       713695.1262
+      ],
+      [
+       7599801.9566,
+       714295.1262
+      ],
+      [
+       7601601.9566,
+       714295.1262
+      ],
+      [
+       7601601.9566,
+       714195.1262
+      ],
+      [
+       7601051.9566,
+       714045.1262
+      ],
+      [
+       7600451.9566,
+       713895.1262
+      ],
+      [
+       7599801.9566,
+       713695.1262
+      ]
+     ]
+    ]
+   }
+  }
+ ]
+}

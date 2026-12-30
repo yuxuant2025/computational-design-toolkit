@@ -1,0 +1,11 @@
+{
+  "base_e": 7600700.0,
+  "base_n": 713600.0,
+  "base_z": 150.0,
+  "crs_unit": "ft",
+  "epsg": 2269,
+  "grid_scale": 1.0,
+  "model_unit": "ft",
+  "name": "Synthetic example site",
+  "north_bearing_deg": 12.0
+}
